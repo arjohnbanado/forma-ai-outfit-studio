@@ -1,0 +1,28 @@
+# AI models
+/models/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.task
+*.bin
+
+# Uploaded and generated images
+/storage/
+
+# Hugging Face cache
+.cache/
+
+# Environment variables
+.env
+.env.local
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
